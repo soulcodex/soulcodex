@@ -4,7 +4,7 @@
 
 I’m a product and systems engineer based in Spain. I build products end to end, from architecture and code to infrastructure and operations. I work with your team to deliver reliable software and leave the knowledge with the people who run it.
 
-[![Visit soulcodex.dev](assets/website-button.svg)](https://soulcodex.dev/)
+[![Visit soulcodex.dev](assets/website-button.svg)](https://soulcodex.dev/go/github)
 [![Book a call](assets/book-call-button.svg)](https://booking.soulcodex.link/)
 
 ## What I work on
