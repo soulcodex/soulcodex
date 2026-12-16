@@ -20,10 +20,10 @@ Harnesses, shared context, practical workshops and talks.
 
 ## Open source
 
-[![agentic. Composable instructions, profiles and skills.](assets/agentic-card.svg)](https://github.com/soulcodex/agentic)
+[![chameleon. Portable agent harnesses. Rules, agents, MCP and skills.](assets/chameleon-card.svg)](https://github.com/soulcodex/chameleon)
 [![valado. Executable architecture policies, explicit boundaries and exceptions.](assets/valado-card.svg)](https://github.com/soulcodex/valado)
 
-- [agentic](https://github.com/soulcodex/agentic)
+- [chameleon](https://github.com/soulcodex/chameleon)
 - [valado](https://github.com/soulcodex/valado)
 
 I share what I learn through open-source, practical talks, articles, and workshops.
