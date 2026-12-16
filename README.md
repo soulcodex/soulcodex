@@ -21,10 +21,10 @@ Harnesses, shared context, practical workshops and talks.
 ## Open source
 
 [![agentic. Composable instructions, profiles and skills.](assets/agentic-card.svg)](https://github.com/soulcodex/agentic)
-![valado. Coming soon. Not yet available to use. Executable architecture policies, explicit boundaries and exceptions.](assets/valado-card.svg)
+[![valado. Executable architecture policies, explicit boundaries and exceptions.](assets/valado-card.svg)](https://github.com/soulcodex/valado)
 
 - [agentic](https://github.com/soulcodex/agentic)
-- **valado**. Coming soon. Not yet available to use.
+- [valado](https://github.com/soulcodex/valado)
 
 I share what I learn through open-source, practical talks, articles, and workshops.
 
